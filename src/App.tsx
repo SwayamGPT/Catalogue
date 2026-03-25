@@ -55,10 +55,10 @@ const MOCK_PRODUCTS: Product[] = [
     description: 'Detailed petal rose stick with gradient coloring for a natural look. Ships in 7-10 business days.',
     image: 'https://i.postimg.cc/bvdkNVcd/Gemini-Generated-Image-24s7qc24s7qc24s7.png',
     sku: 'TB005',
-    retailPrice: 31.00,
-    priceMoq10: 15.50,
-    priceMoq20Plus: 12.00,
-    priceMoq50Plus: 10.00
+    retailPrice: 279,
+    priceMoq10: 250,
+    priceMoq20Plus: 230,
+    priceMoq50Plus: 210.00
   },
   {
     id: '6',
