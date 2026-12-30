@@ -1,23 +1,42 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Twisted Bliss Wholesale Catalogue
 
-# Run and deploy your AI Studio app
+A product catalogue for wholesale buyers of Twisted Bliss crochet flowers. Each product shows its retail price and the lower prices for orders of 10, 20 and 50 or more.
 
-This contains everything you need to run your app locally.
+**Live:** https://catalogue-pied.vercel.app
 
-View your app in AI Studio: https://ai.studio/apps/ed85fa99-8b8c-44b6-8d18-97921aebd49c
+Built with React, TypeScript, Vite and Tailwind CSS.
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+- Search by product name or SKU
+- Prices by order quantity
+- Ordering, payment and customization terms
+- Works on phones and desktops
 
+## Run it
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Needs Node.js 20.19 or newer. No API key or `.env` file is needed.
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run lint       # type check
+npm run build      # production build in dist/
+npm run preview    # serve that build locally
+```
+
+## Update the catalogue
+
+Products are in the `MOCK_PRODUCTS` list in `src/App.tsx`:
+
+| Field | Meaning |
+|---|---|
+| `name`, `description`, `sku` | Shown on the card |
+| `image` | Image URL |
+| `retailPrice` | Price for one |
+| `priceMoq10`, `priceMoq20Plus`, `priceMoq50Plus` | Price each at those quantities |
+
+Contact details and ordering terms are in the same file. The card layout is in `src/components/ProductCard.tsx`.
 
 ## License
 
